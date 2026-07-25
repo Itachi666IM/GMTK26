@@ -1,9 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Evo.UI;
+using System;
 
 public class PlayerMovement : MonoBehaviour
 {
+    public event EventHandler OnClueRead;
     private const string MOUSE_SENSITIVITY = "Mouse_Sensitivity";
     private CharacterController characterController;
     [SerializeField] InputActionReference playerMovement;
@@ -27,11 +29,13 @@ public class PlayerMovement : MonoBehaviour
         mouseSensitivitySlider.value = mouseSensitivity;
         messageReadButton.onClick.AddListener(() =>
         {
+            OnClueRead?.Invoke(this, EventArgs.Empty);
             currentObject.gameObject.SetActive(false);
             currentObject = null;
             Cursor.lockState = CursorLockMode.Locked;
             messagePanel.SetActive(false);
             isChecking = false;
+            once = false;
         });
     }
 
