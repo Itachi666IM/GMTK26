@@ -114,9 +114,9 @@ GameObject:
   - component: {fileID: 5724157865862310864}
   - component: {fileID: 9176335922898177744}
   - component: {fileID: 2154943675695888412}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -177,7 +177,7 @@ MonoBehaviour:
   playerMovement: {fileID: 9138557931854344540, guid: 9b900c520b3c7c941ae3b4eb4c5de3cc, type: 3}
   speed: 2
   gravityControl: -9.81
-  mouseSensitivity: 0.05
+  mouseSensitivitySlider: {fileID: 0}
 --- !u!114 &2154943675695888412
 MonoBehaviour:
   m_ObjectHideFlags: 0
