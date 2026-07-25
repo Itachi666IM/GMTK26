@@ -22,4 +22,15 @@ public class MusicManager : MonoBehaviour
         myAudio.volume = volumeSlider.value;
         PlayerPrefs.SetFloat(MUSIC_VOLUME, myAudio.volume);
     }
+
+    public void SetVolumeFromGame(Slider pauseMenuSlider)
+    {
+        myAudio.volume = pauseMenuSlider.value;
+        PlayerPrefs.SetFloat(MUSIC_VOLUME, pauseMenuSlider.value);
+    }
+
+    public float GetVolume()
+    {
+        return myAudio.volume;
+    }
 }
