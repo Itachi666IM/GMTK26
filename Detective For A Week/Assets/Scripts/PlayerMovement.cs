@@ -29,7 +29,7 @@ public class PlayerMovement : MonoBehaviour
         moveDirection = transform.right * moveInputDir.x + transform.forward * moveInputDir.y;
 
         Vector3 velocity = new Vector3(0, 0, 0);
-        velocity.y += gravityControl * Time.deltaTime;
+        velocity.y += gravityControl;
         characterController.Move(moveDirection * speed * Time.deltaTime);
         characterController.Move(velocity * Time.deltaTime);
     }
