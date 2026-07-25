@@ -8,11 +8,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private float gravityControl;
     [SerializeField] private float mouseSensitivity;
-    [SerializeField] private GameObject notePad;
-    [SerializeField] private GameObject spotLight;
     private Vector3 moveDirection;
     private Vector2 turnDirection;
-    private bool isWriting = false;
 
     private void Awake()
     {
@@ -21,31 +18,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        if(!isWriting)
-        {
-            HandleMovement();
-            HandleRotation();
-        }
-        if(Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            ToggleWriting();
-        }
-    }
-
-    private void ToggleWriting()
-    {
-        if(isWriting)
-        {
-            isWriting = false;
-            notePad.SetActive(false);
-            spotLight.SetActive(false);
-        }
-        else
-        {
-            isWriting = true;
-            notePad.SetActive(true);
-            spotLight.SetActive(true);
-        }
+        HandleMovement();
+        HandleRotation();
+      
     }
 
     private void HandleMovement()
