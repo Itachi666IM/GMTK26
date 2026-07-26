@@ -3,7 +3,6 @@ using UnityEngine.InputSystem;
 using Evo.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
-using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
@@ -12,7 +11,6 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Button resumeButton;
     [SerializeField] private Button restartButton;
     [SerializeField] private Button exitButton;
-    [SerializeField] private Slider musicVolume;
     [SerializeField] private TMP_Text clueText;
     [SerializeField] private GameObject investigationCompleteTest;
     [SerializeField] private Countdown countdownTimer;
@@ -43,7 +41,6 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        musicVolume.value = MusicManager.Instance.GetVolume();
         player.OnClueRead += Player_OnClueRead;
     }
 
@@ -59,10 +56,6 @@ public class GameManager : MonoBehaviour
         clueText.text = "Clue : " + numberOfClues.ToString() + " / 5";
     }
 
-    public void SetVolume()
-    {
-        MusicManager.Instance.SetVolumeFromGame(musicVolume);
-    }
 
     private void Update()
     {
