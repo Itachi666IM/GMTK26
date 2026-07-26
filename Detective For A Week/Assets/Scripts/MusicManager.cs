@@ -11,10 +11,23 @@ public class MusicManager : MonoBehaviour
     private void Awake()
     {
         Instance = this;
+        ManageSingleton();
         myAudio = GetComponent<AudioSource>();
         myAudio.volume = PlayerPrefs.GetFloat(MUSIC_VOLUME, 0.3f);
         volumeSlider.value = myAudio.volume;
-        DontDestroyOnLoad(gameObject);
+    }
+
+    private void ManageSingleton()
+    {
+        int instance = FindObjectsByType<MusicManager>(FindObjectsSortMode.None).Length;
+        if(instance > 1)
+        {
+            Destroy(gameObject);
+        }
+        else
+        {
+            DontDestroyOnLoad (gameObject);
+        }
     }
 
     public void SetVolume()
