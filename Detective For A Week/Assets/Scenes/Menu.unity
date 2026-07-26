@@ -2580,7 +2580,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b487563ddf770749b99cad270c53774, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicManager
-  volumeSlider: {fileID: 1642818666}
 --- !u!1001 &696105423
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6527,6 +6526,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1642818665}
   - component: {fileID: 1642818666}
+  - component: {fileID: 1642818667}
   m_Layer: 5
   m_Name: Music Slider
   m_TagString: Untagged
@@ -6609,9 +6609,9 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 676148838}
-        m_TargetAssemblyTypeName: MusicManager, Assembly-CSharp
-        m_MethodName: SetVolume
+      - m_Target: {fileID: 1642818667}
+        m_TargetAssemblyTypeName: VolumeSlider, Assembly-CSharp
+        m_MethodName: ChangeMusicVolume
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6660,6 +6660,18 @@ MonoBehaviour:
   navigationFoldout: 0
   referencesFoldout: 0
   eventsFoldout: 1
+--- !u!114 &1642818667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1642818664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 663d8d3d81941ed4f918729b79b70e74, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSlider
 --- !u!1 &1646926146
 GameObject:
   m_ObjectHideFlags: 0
