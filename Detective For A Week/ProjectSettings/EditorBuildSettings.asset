@@ -15,11 +15,11 @@ EditorBuildSettings:
     path: Assets/Polygon-Mega Survival Tools/Scenes/Level_01.unity
     guid: 04745243d3b81d44ab1a8461c6622066
   - enabled: 1
-    path: Assets/Scenes/Quiz Scene.unity
-    guid: b132fdfdc76803a4e89d13ef574eca83
-  - enabled: 1
     path: Assets/Scenes/Timeout Lose.unity
     guid: 4058a1bee681c534ca0c023cf841bbd7
+  - enabled: 1
+    path: Assets/Scenes/Quiz Scene.unity
+    guid: b132fdfdc76803a4e89d13ef574eca83
   - enabled: 1
     path: Assets/Scenes/Lose.unity
     guid: e7bb756dc3031e9498dd3122274558e4

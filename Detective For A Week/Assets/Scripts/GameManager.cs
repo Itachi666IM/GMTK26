@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using Evo.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
+using Unity.VisualScripting;
 
 public class GameManager : MonoBehaviour
 {
@@ -77,8 +78,13 @@ public class GameManager : MonoBehaviour
         {
             countdownTimer.PauseTimer();
             investigationCompleteTest.SetActive(true);
-            Invoke(nameof(InvokeNextScene), 4f);
+            Invoke(nameof(InvokeQuizScene), 4f);
         }
+    }
+
+    private void InvokeQuizScene()
+    {
+        SceneManager.LoadScene(4);
     }
 
     public void InvokeNextScene()
