@@ -5590,7 +5590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableObjects
   blinkingLight: {fileID: 1722105703}
-  clue: This putty seemed to have been sealed again...rrrrr... oh so it is indeed
+  clue: This putty bag seemed to have been sealed again...rrrrr... oh so it is indeed
     drugs. How unclever.
   clueText: {fileID: 243749715}
   messagePanel: {fileID: 204966584}
@@ -11266,8 +11266,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableObjects
   blinkingLight: {fileID: 1590831066}
-  clue: The axe has chipping and scratches all over it. As if it was handled very
-    roughly, or SOMEONE was handled roughly using this.
+  clue: The axe is in a bad condition. The handle has some fingerprint marks and
+    there is some dried flesh stuck. Ugh... gross!
   clueText: {fileID: 243749715}
   messagePanel: {fileID: 204966584}
 --- !u!4 &850961089 stripped
@@ -28067,7 +28067,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableObjects
   blinkingLight: {fileID: 2077374001}
-  clue: This concrete mixer is jammed. Oh wait, there is a note here which says 3597.
+  clue: This concrete mixer is jammed. Oh wait, there is a note here which says 3578.
     This must be there vehicle number!
   clueText: {fileID: 243749715}
   messagePanel: {fileID: 204966584}
@@ -28748,8 +28748,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableObjects
   blinkingLight: {fileID: 715823196}
-  clue: This is a camp knife. I have seen plenty of these in my work. The manufacturer
-    is not from this place, someone brought it here; another clue!
+  clue: This is a camp knife. The manufacturer is not from this place, someone brought
+    it here; another clue!
   clueText: {fileID: 243749715}
   messagePanel: {fileID: 204966584}
 --- !u!1001 &1903578054
