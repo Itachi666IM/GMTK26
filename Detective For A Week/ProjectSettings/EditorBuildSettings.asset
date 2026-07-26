@@ -5,18 +5,27 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/Game.unity
-    guid: ffc4e890caedd3b45832a45f78aa3793
   - enabled: 1
     path: Assets/Scenes/Menu.unity
     guid: 145f48509552f52429f49711df2c1fcb
+  - enabled: 1
+    path: Assets/Scenes/Story.unity
+    guid: 5142e6a636513ad419ae74e6ccdac71f
   - enabled: 1
     path: Assets/Polygon-Mega Survival Tools/Scenes/Level_01.unity
     guid: 04745243d3b81d44ab1a8461c6622066
   - enabled: 1
     path: Assets/Scenes/Quiz Scene.unity
     guid: b132fdfdc76803a4e89d13ef574eca83
+  - enabled: 1
+    path: Assets/Scenes/Timeout Lose.unity
+    guid: 4058a1bee681c534ca0c023cf841bbd7
+  - enabled: 1
+    path: Assets/Scenes/Lose.unity
+    guid: e7bb756dc3031e9498dd3122274558e4
+  - enabled: 1
+    path: Assets/Scenes/Win.unity
+    guid: 78cd13d98f36f2e499c13a7abf4efbd9
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 4af1858d3c354554dab11ef76ada6e14, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
