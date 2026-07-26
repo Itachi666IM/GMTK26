@@ -2,6 +2,7 @@ using UnityEngine;
 using Evo.UI;
 using TMPro;
 using System;
+using UnityEngine.SceneManagement;
 
 public class QuizManager : MonoBehaviour
 {
@@ -32,6 +33,7 @@ public class QuizManager : MonoBehaviour
 
     private void Awake()
     {
+        Cursor.lockState = CursorLockMode.None;
         currentQuestion = questions[index];
         questionText.text = "";
         questionText.text = currentQuestion;
@@ -53,11 +55,11 @@ public class QuizManager : MonoBehaviour
         {
             if(numberOfCorrectAnswers == 3)
             {
-                Debug.Log("You Win!");
+                SceneManager.LoadScene("Win");
             }
             else
             {
-                Debug.Log("You Lose");
+                SceneManager.LoadScene("Lose");
             }
         });
     }
@@ -81,7 +83,6 @@ public class QuizManager : MonoBehaviour
             choiceText2.text = "";
             choiceText3.text = "";
             choices.gameObject.SetActive(false);
-            Debug.Log("Answered All Questions");
             submitButton.gameObject.SetActive(true);
         }
     }
